@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>उत्पादने - अरिहंत रोपवाटिका</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="{{ url_for('home') }}">
+                <i class="fas fa-seedling me-2"></i>अरिहंत रोपवाटिका
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}">मुख्यपृष्ठ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('about') }}">आमच्याबद्दल</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="{{ url_for('products') }}">उत्पादने</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('contact') }}">संपर्क</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-success text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold">आमली उत्पादने</h1>
+                    <p class="lead">प्रीमियम दर्जाच्या ऊस जाती</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Product 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="product-card card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-seedling text-success fa-4x mb-3"></i>
+                            <h4 class="card-title">Co 86032</h4>
+                            <p class="text-muted">लोकप्रिय लवकर पिकणारी जात</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>लवकर पिकणारी (१०-११ महिने)</li>
+                                <li><i class="fas fa-check text-success me-2"></i>उच्च साखर सामग्री</li>
+                                <li><i class="fas fa-check text-success me-2"></i>रोग प्रतिरोधक</li>
+                                <li><i class="fas fa-check text-success me-2"></i>उत्पादन: १००-१२० टन/हेक्टर</li>
+                            </ul>
+                            <div class="price-tag">
+                                <h5 class="text-success">₹१५,००० प्रति एकर</h5>
+                            </div>
+                            <button class="btn btn-success mt-3">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="product-card card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-seedling text-success fa-4x mb-3"></i>
+                            <h4 class="card-title">Co 0238</h4>
+                            <p class="text-muted">उच्च उत्पादन जात</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>मध्यम कालावधी (१२-१३ महिने)</li>
+                                <li><i class="fas fa-check text-success me-2"></i>उत्कृष्ट रस गुणवत्ता</li>
+                                <li><i class="fas fa-check text-success me-2"></i>तणाव सहनशील</li>
+                                <li><i class="fas fa-check text-success me-2"></i>उत्पादन: १२०-१४० टन/हेक्टर</li>
+                            </ul>
+                            <div class="price-tag">
+                                <h5 class="text-success">₹१६,००० प्रति एकर</h5>
+                            </div>
+                            <button class="btn btn-success mt-3">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="product-card card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-seedling text-success fa-4x mb-3"></i>
+                            <h4 class="card-title">Co 05011</h4>
+                            <p class="text-muted">दुष्काळ प्रतिरोधक जात</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>उशीर पिकणारी (१४-१५ महिने)</li>
+                                <li><i class="fas fa-check text-success me-2"></i>दुष्काळ सहनशील</li>
+                                <li><i class="fas fa-check text-success me-2"></i>पाणी कमी असलेल्या भागांसाठी चांगले</li>
+                                <li><i class="fas fa-check text-success me-2"></i>उत्पादन: ९०-११० टन/हेक्टर</li>
+                            </ul>
+                            <div class="price-tag">
+                                <h5 class="text-success">₹१४,००० प्रति एकर</h5>
+                            </div>
+                            <button class="btn btn-success mt-3">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="product-card card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-seedling text-success fa-4x mb-3"></i>
+                            <h4 class="card-title">Co 98014</h4>
+                            <p class="text-muted">लाल कुजवा प्रतिरोधक</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>मध्यम कालावधी (१२ महिने)</li>
+                                <li><i class="fas fa-check text-success me-2"></i>लाल कुजवा प्रतिरोधक</li>
+                                <li><i class="fas fa-check text-success me-2"></i>चांगली पुन्हा पिकण्याची क्षमता</li>
+                                <li><i class="fas fa-check text-success me-2"></i>उत्पादन: ११०-१३० टन/हेक्टर</li>
+                            </ul>
+                            <div class="price-tag">
+                                <h5 class="text-success">₹१५,५०० प्रति एकर</h5>
+                            </div>
+                            <button class="btn btn-success mt-3">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="product-card card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-seedling text-success fa-4x mb-3"></i>
+                            <h4 class="card-title">Co 99006</h4>
+                            <p class="text-muted">उच्च साखर सामग्री</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>लवकर पिकणारी (११ महिने)</li>
+                                <li><i class="fas fa-check text-success me-2"></i>अत्यंत उच्च साखर सामग्री</li>
+                                <li><i class="fas fa-check text-success me-2"></i>साखर कारखान्यांकडून प्राधान्य</li>
+                                <li><i class="fas fa-check text-success me-2"></i>उत्पादन: १००-१२० टन/हेक्टर</li>
+                            </ul>
+                            <div class="price-tag">
+                                <h5 class="text-success">₹१७,००० प्रति एकर</h5>
+                            </div>
+                            <button class="btn btn-success mt-3">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="product-card card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-seedling text-success fa-4x mb-3"></i>
+                            <h4 class="card-title">Co 85019</h4>
+                            <p class="text-muted">पारंपरिक जात</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>मध्यम कालावधी (१३ महिने)</li>
+                                <li><i class="fas fa-check text-success me-2"></i>स्थानिक परिस्थितींना अनुकूल</li>
+                                <li><i class="fas fa-check text-success me-2"></i>गूळ उत्पादनासाठी चांगले</li>
+                                <li><i class="fas fa-check text-success me-2"></i>उत्पादन: ९५-११५ टन/हेक्टर</li>
+                            </ul>
+                            <div class="price-tag">
+                                <h5 class="text-success">₹१३,५०० प्रति एकर</h5>
+                            </div>
+                            <button class="btn btn-success mt-3">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Assurance Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="text-center mb-5">आमले गुणवत्ता आश्वासन</h2>
+                    <div class="row text-center">
+                        <div class="col-md-3 mb-4">
+                            <div class="quality-item">
+                                <i class="fas fa-microscope text-success fa-3x mb-3"></i>
+                                <h5>प्रयोगशाळेत तपासलेले</h5>
+                                <p>रोग प्रतिरोध आणि अंकुरण दरासाठी सर्व जातींची चाचणी</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4">
+                            <div class="quality-item">
+                                <i class="fas fa-certificate text-success fa-3x mb-3"></i>
+                                <h5>प्रमाणित रोपे</h5>
+                                <p>सरकार द्वारे मंजूर आणि प्रमाणित ऊस जाती</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4">
+                            <div class="quality-item">
+                                <i class="fas fa-shield-alt text-success fa-3x mb-3"></i>
+                                <h5>रोगमुक्त</h5>
+                                <p>१००% रोगमुक्त लागवड सामग्री हमी</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4">
+                            <div class="quality-item">
+                                <i class="fas fa-leaf text-success fa-3x mb-3"></i>
+                                <h5>ताज्या रोपे</h5>
+                                <p>ताज्या कापलेली आणि योग्यप्रकारे देखभाल केलेली रोपे</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Process Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="text-center mb-5">कसे ऑर्डर करावे</h2>
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="process-step text-center">
+                                <div class="step-number bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                    <span class="fw-bold">1</span>
+                                </div>
+                                <h5>जात निवडा</h5>
+                                <p>आपल्या जमिनी आणि हवामानाच्या परिस्थितींनुसार योग्य ऊस जात निवडा</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="process-step text-center">
+                                <div class="step-number bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                    <span class="fw-bold">2</span>
+                                </div>
+                                <h5>आमच्याशी संपर्क साधा</h5>
+                                <p>आपल्या आवश्यकता चर्चा करण्यासाठी आणि उपलब्धता पुष्टी करण्यासाठी आमच्या नर्सरीला कॉल करा किंवा भेट द्या</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="process-step text-center">
+                                <div class="step-number bg-success text-success rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                    <span class="fw-bold">3</span>
+                                </div>
+                                <h5>वितरण मिळवा</h5>
+                                <p>तज्ञ मार्गदर्शनासह आपल्या शेतावर दर्जेदार ऊस रोपे मिळवा</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-seedling me-2"></i>अरिहंत रोपवाटिका</h5>
+                    <p>प्रीमियम ऊस रोपवाटिका</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>&copy; २०२४ अरिहंत रोपवाटिका. सर्व हक्क सुरक्षित.</p>
+                    <div>
+                        <a href="https://www.instagram.com/arihant_ropvatika_6244" class="text-white me-3" target="_blank">
+                            <i class="fab fa-instagram fa-lg"></i>
+                        </a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-whatsapp fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

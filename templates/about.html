@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>आमच्याबद्दल - अरिहंत रोपवाटिका</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="{{ url_for('home') }}">
+                <i class="fas fa-seedling me-2"></i>अरिहंत रोपवाटिका
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}">मुख्यपृष्ठ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="{{ url_for('about') }}">आमच्याबद्दल</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('products') }}">उत्पादने</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('contact') }}">संपर्क</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-success text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold">अरिहंत रोपवाटिका बद्दल</h1>
+                    <p class="lead">ऊस लागवडीत आपला विश्वासार्ह सहकारी</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="about-content">
+                        <h2 class="mb-4">आमची कथा</h2>
+                        <p class="lead">
+                            अरिहंत रोपवाटिका ही महाराष्ट्रातील कोल्हापूर जिल्ह्यातील वसगडे, तालुका-करवीर येथे स्थित एक प्रमुख ऊस नर्सरी आहे. 
+                            शेतकऱ्यांना सर्वोत्तम दर्जाची ऊस रोपे प्रदान करण्याच्या दृष्टीने स्थापन केलेली, 
+                            आम्ही कृषी समुदायात विश्वासार्ह नाव बनले आहे.
+                        </p>
+                        <p>
+                            आमची यात्रा एका साध्या मिशनच्या साथी सुरू झाली: दर्जेदार लागवड सामग्री आणि 
+                            चांगले उत्पादन शोधणाऱ्या शेतकऱ्यांमधील अंतर कमी करणे. वर्षांच्या काळात, आम्ही एका लहान नर्सरीपासून 
+                            एका संपूर्ण ऊस रोप पुरवठादारापर्यंत वाढले आहोत, महाराष्ट्र आणि शेजारील राज्यांतील शेतकऱ्यांची सेवा करत आहोत.
+                        </p>
+
+                        <h3 class="mt-5 mb-3">आमचे मिशन</h3>
+                        <p>
+                            रोगमुक्त, उच्च दर्जाच्या ऊस जाती प्रदान करणे ज्यामुळे चांगले अंकुरण दर, 
+                            सुधारित उत्पादन आणि आमच्या शेतकरी समुदायासाठी शाश्वत शेतीच्या पद्धतींची खात्री होईल.
+                        </p>
+
+                        <h3 class="mt-5 mb-3">आमचे दृष्टिकोन</h3>
+                        <p>
+                            महाराष्ट्रातील अग्रगण्य ऊस नर्सरी बनणे, जी गुणवत्ता, विश्वसनीयता आणि 
+                            अविश्वसनीय ग्राहक सेवेसाठी ओळखली जाते, तसेच कृषी क्षेत्राच्या वाढीला योगदान देते.
+                        </p>
+
+                        <h3 class="mt-5 mb-3">आम्हाला का निवडावे?</h3>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="d-flex">
+                                    <i class="fas fa-check-circle text-success fa-2x me-3 mt-1"></i>
+                                    <div>
+                                        <h5>गुणवत्ता आश्वासन</h5>
+                                        <p>आमली सर्व ऊस रोपे रोगमुक्त आहेत आणि गुणवत्तेसाठी प्रमाणित आहेत</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="d-flex">
+                                    <i class="fas fa-check-circle text-success fa-2x me-3 mt-1"></i>
+                                    <div>
+                                        <h5>तज्ञ मार्गदर्शन</h5>
+                                        <p>लागवड आणि लागवड तंत्रांवर व्यावसायिक सल्ला</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="d-flex">
+                                    <i class="fas fa-check-circle text-success fa-2x me-3 mt-1"></i>
+                                    <div>
+                                        <h5>विविधता</h5>
+                                        <p>विविध प्रकारच्या जमिनींसाठी योग्य असलेल्या अनेक ऊस जाती</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="d-flex">
+                                    <i class="fas fa-check-circle text-success fa-2x me-3 mt-1"></i>
+                                    <div>
+                                        <h5>वेळेवर वितरण</h5>
+                                        <p>अनुकूल लागवड वेळ सुनिश्चित करण्यासाठी त्वरित वितरण सेवा</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 mb-4">
+                    <div class="stat-item">
+                        <h2 class="text-success fw-bold">1000+</h2>
+                        <p>सुखी शेतकरी</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-item">
+                        <h2 class="text-success fw-bold">15+</h2>
+                        <p>ऊस जाती</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-item">
+                        <h2 class="text-success fw-bold">10+</h2>
+                        <p>वर्षांचा अनुभव</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-item">
+                        <h2 class="text-success fw-bold">95%</h2>
+                        <p>अंकुरण दर</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h3 class="mb-4">आमची नर्सरीला भेट द्या</h3>
+                    <div class="location-info">
+                        <p><i class="fas fa-map-marker-alt text-success me-2"></i>
+                            <strong>पत्ता:</strong> वसगडे, तालुका-करवीर, जिल्हा कोल्हापूर, महाराष्ट्र ४१६००८</p>
+                        <p><i class="fas fa-phone text-success me-2"></i>
+                            <strong>फोन:</strong> +९१ ९८६०६४६२४४</p>
+                        <p><i class="fas fa-envelope text-success me-2"></i>
+                            <strong>ईमेल:</strong> arihantropvatika@email.com</p>
+                        <p><i class="fas fa-clock text-success me-2"></i>
+                            <strong>व्यवसायाची वेळ:</strong></p>
+                        <ul>
+                            <li>सोमवार - शनिवार: सकाळी ८:०० - संध्याकाळी ६:००</li>
+                            <li>रविवार: सकाळी ९:०० - दुपारी २:००</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="map-placeholder bg-light p-5 rounded text-center">
+                        <i class="fas fa-map-marked-alt text-success" style="font-size: 100px;"></i>
+                        <p class="mt-3">येथे नकाशा एकीकरण जोडले जाऊ शकते</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-seedling me-2"></i>अरिहंत रोपवाटिका</h5>
+                    <p>प्रीमियम ऊस रोपवाटिका</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>&copy; २०२४ अरिहंत रोपवाटिका. सर्व हक्क सुरक्षित.</p>
+                    <div>
+                        <a href="https://www.instagram.com/arihant_ropvatika_6244" class="text-white me-3" target="_blank">
+                            <i class="fab fa-instagram fa-lg"></i>
+                        </a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-whatsapp fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
